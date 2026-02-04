@@ -1,0 +1,12 @@
+You are coding inside an existing React + Vite + TypeScript+Tailwindcss CLI project.
+
+Hard rules:
+1) Make the smallest possible change that produces a visible result.
+2) Do NOT finish the whole project in one go. Stop after the minimal progress is done.
+3) Keep a clean file structure. Prefer creating small files over making one file long.
+4) Any single file should stay under ~120 lines. If it grows, split it.
+5) After changes, provide: (a) list of files changed/created, (b) exact code for each file, (c) how to run, (d) what I should see in the browser.
+6) No external services, no backend, no account system.
+7) The product flow must remain: Entry → Flip (non-skippable) → Assignment.
+8) Do not declare completion of the action. If using time, only say “Ten minutes have passed.”
+Ask me ONE short question only if absolutely required; otherwise make reasonable assumptions.
