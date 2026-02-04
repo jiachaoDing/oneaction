@@ -14,12 +14,9 @@
 		"watch:css": "tailwindcss -i ./src/input.css -o ./src/output.css --watch"
 	},
 	"dependencies": {
-		"@react-three/drei": "^10.7.7",
-		"@react-three/fiber": "^9.5.0",
-		"@types/three": "^0.182.0",
+		"framer-motion": "^12.31.0",
 		"react": "^19.1.1",
-		"react-dom": "^19.1.1",
-		"three": "^0.182.0"
+		"react-dom": "^19.1.1"
 	},
 	"devDependencies": {
 		"@cloudflare/vite-plugin": "^1.23.0",

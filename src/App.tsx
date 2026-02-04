@@ -1,11 +1,8 @@
 import { useState, useEffect } from 'react';
 import type { Phase } from './core/phase';
 import { EntryScreen } from './ui/EntryScreen';
-import { FlipScreen } from './ui/FlipScreen';
 import { AssignedScreen } from './ui/AssignedScreen';
 import { PlaceholderScreen } from './ui/PlaceholderScreen';
-import actions from './content/actions.json';
-import { getRandomIndex } from './core/random';
 
 function App() {
   const [phase, setPhase] = useState<Phase>('entry');
@@ -19,33 +16,34 @@ function App() {
     }
   }, []);
 
-  const handleFlipComplete = () => {
-    // Pick a new action if we don't have one, or use existing
-    let currentAction = sessionStorage.getItem('locked_action');
+  const handleFlipComplete = (selectedAction: string) => {
+    sessionStorage.setItem('locked_action', selectedAction);
+    setAction(selectedAction);
     
-    if (!currentAction) {
-      const index = getRandomIndex(actions.length);
-      currentAction = actions[index];
-      sessionStorage.setItem('locked_action', currentAction);
-    }
-    
-    setAction(currentAction);
-    setPhase('assigned');
+    // Slight delay before showing assigned screen to let the wheel "settle" visually?
+    // Or immediate? Design doc says "The wheel stops... Time begins immediately."
+    // Let's give it 1s for the user to register the result on the wheel.
+    setTimeout(() => {
+      setPhase('assigned');
+    }, 1500);
   };
 
-  if (phase === 'entry') {
-    return <EntryScreen onStart={() => setPhase('flip')} />;
-  }
-
-  if (phase === 'flip') {
-    return <FlipScreen onComplete={handleFlipComplete} />;
-  }
+  // Render Logic
+  // We combine Entry and Flip into the EntryScreen component to allow smooth transition
+  // AssignedScreen replaces them completely.
 
   if (phase === 'assigned') {
     return <AssignedScreen action={action} />;
   }
 
-  return <PlaceholderScreen phase={phase} />;
+  return (
+    <EntryScreen 
+      phase={phase as 'entry' | 'flip'}
+      onStart={() => setPhase('flip')}
+      onWheelComplete={handleFlipComplete}
+      targetAction={action || null}
+    />
+  );
 }
 
 export default App;
