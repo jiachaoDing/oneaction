@@ -1,0 +1,502 @@
+[
+  {
+    "id": "1",
+    "text": "The best way to fix the world is to fix yourself.",
+    "author": "Jordan Peterson"
+  },
+  {
+    "id": "2",
+    "text": "Compare yourself to who you were yesterday, not to who someone else is today.",
+    "author": "Jordan Peterson"
+  },
+  {
+    "id": "3",
+    "text": "Clean your room.",
+    "author": "Jordan Peterson"
+  },
+  {
+    "id": "4",
+    "text": "Tell the truth, or at least don't lie.",
+    "author": "Jordan Peterson"
+  },
+  {
+    "id": "5",
+    "text": "Pursue what is meaningful (not what is expedient).",
+    "author": "Jordan Peterson"
+  },
+  {
+    "id": "6",
+    "text": "Stand up straight with your shoulders back.",
+    "author": "Jordan Peterson"
+  },
+  {
+    "id": "7",
+    "text": "Treat yourself like someone you are responsible for helping.",
+    "author": "Jordan Peterson"
+  },
+  {
+    "id": "8",
+    "text": "Make friends with people who want the best for you.",
+    "author": "Jordan Peterson"
+  },
+  {
+    "id": "9",
+    "text": "Assume that the person you are listening to might know something you don't.",
+    "author": "Jordan Peterson"
+  },
+  {
+    "id": "10",
+    "text": "Be precise in your speech.",
+    "author": "Jordan Peterson"
+  },
+  {
+    "id": "11",
+    "text": "If you are not willing to be a fool, you can’t become a master.",
+    "author": "Jordan Peterson"
+  },
+  {
+    "id": "12",
+    "text": "He who has a why to live can bear almost any how.",
+    "author": "Friedrich Nietzsche"
+  },
+  {
+    "id": "13",
+    "text": "Man is not worried by real problems so much as by his imagined anxieties about real problems.",
+    "author": "Epictetus"
+  },
+  {
+    "id": "14",
+    "text": "We suffer more often in imagination than in reality.",
+    "author": "Seneca"
+  },
+  {
+    "id": "15",
+    "text": "You are free the moment you realize you owe no one a performance.",
+    "author": "Naval Ravikant"
+  },
+  {
+    "id": "16",
+    "text": "The most dangerous way to lose time is not to waste it, but to spend it doing things that don’t matter.",
+    "author": "Unknown"
+  },
+  {
+    "id": "17",
+    "text": "Discipline is choosing between what you want now and what you want most.",
+    "author": "Abraham Lincoln (attributed)"
+  },
+  {
+    "id": "18",
+    "text": "Clarity comes from engagement, not thought.",
+    "author": "Marie Forleo"
+  },
+  {
+    "id": "19",
+    "text": "You don’t rise to the level of your goals. You fall to the level of your systems.",
+    "author": "James Clear"
+  },
+  {
+    "id": "20",
+    "text": "If you avoid suffering, you also avoid growth.",
+    "author": "Carl Jung"
+  },
+  {
+    "id": "21",
+    "text": "The price of anything is the amount of life you exchange for it.",
+    "author": "Henry David Thoreau"
+  },
+  {
+    "id": "22",
+    "text": "Nothing changes if nothing changes.",
+    "author": "Unknown"
+  },
+  {
+    "id": "23",
+    "text": "Comfort is a slow death.",
+    "author": "Unknown"
+  },
+  {
+    "id": "24",
+    "text": "You cannot think your way into a new life. You must live your way into a new way of thinking.",
+    "author": "Unknown"
+  },
+  {
+    "id": "25",
+    "text": "Most people overestimate what they can do in a day and underestimate what they can do in a year.",
+    "author": "Bill Gates"
+  },
+  {
+    "id": "26",
+    "text": "If you are not embarrassed by your past self, you haven’t learned enough.",
+    "author": "Alain de Botton"
+  },
+  {
+    "id": "27",
+    "text": "You don’t decide your future. You decide your habits, and your habits decide your future.",
+    "author": "Unknown"
+  },
+  {
+    "id": "28",
+    "text": "What you practice every day is what you become good at.",
+    "author": "Unknown"
+  },
+  {
+    "id": "29",
+    "text": "Suffering is inevitable. Meaning is optional.",
+    "author": "Viktor Frankl"
+  },
+  {
+    "id": "30",
+    "text": "The first responsibility of a leader is to define reality.",
+    "author": "Max DePree"
+  },
+  {
+    "id": "31",
+    "text": "You are not afraid of failure. You are afraid of judgment.",
+    "author": "Unknown"
+  },
+  {
+    "id": "32",
+    "text": "If it costs you your peace, it’s too expensive.",
+    "author": "Unknown"
+  },
+  {
+    "id": "33",
+    "text": "People do not decide their futures, they decide their habits and their habits decide their futures.",
+    "author": "Aristotle (paraphrased)"
+  },
+  {
+    "id": "34",
+    "text": "What you tolerate will eventually define you.",
+    "author": "Unknown"
+  },
+  {
+    "id": "35",
+    "text": "Action may not bring happiness, but there is no happiness without action.",
+    "author": "William James"
+  },
+  {
+    "id": "36",
+    "text": "Don’t confuse movement with progress.",
+    "author": "Alfred A. Montapert"
+  },
+  {
+    "id": "37",
+    "text": "The man who moves a mountain begins by carrying away small stones.",
+    "author": "Confucius"
+  },
+  {
+    "id": "38",
+    "text": "Most of life is not about great decisions, but about consistent ones.",
+    "author": "Unknown"
+  },
+  {
+    "id": "39",
+    "text": "You will never find time for anything. If you want time, you must make it.",
+    "author": "Charles Buxton"
+  },
+  {
+    "id": "40",
+    "text": "A clear aim is worth more than a perfect plan.",
+    "author": "Unknown"
+  },
+  {
+    "id": "41",
+    "text": "The mind adapts to what you feed it.",
+    "author": "Unknown"
+  },
+  {
+    "id": "42",
+    "text": "You don’t lack motivation. You lack clarity.",
+    "author": "Unknown"
+  },
+  {
+    "id": "43",
+    "text": "Most limits are not real. They are habits with explanations.",
+    "author": "Unknown"
+  },
+  {
+    "id": "44",
+    "text": "You cannot build a life on borrowed values.",
+    "author": "Unknown"
+  },
+  {
+    "id": "45",
+    "text": "What feels like discipline at first becomes identity later.",
+    "author": "Unknown"
+  },
+  {
+    "id": "46",
+    "text": "Anxiety is often the gap between reality and the story you tell yourself.",
+    "author": "Unknown"
+  },
+  {
+    "id": "47",
+    "text": "A person who stands for nothing will fall for anything.",
+    "author": "Malcolm X"
+  },
+  {
+    "id": "48",
+    "text": "You don’t need confidence to start. You need courage.",
+    "author": "Unknown"
+  },
+  {
+    "id": "49",
+    "text": "Freedom is the ability to say no.",
+    "author": "Unknown"
+  },
+  {
+    "id": "50",
+    "text": "If you avoid responsibility, responsibility will still find you.",
+    "author": "Unknown"
+  },
+  {
+    "id": "51",
+    "text": "Most people want change without discomfort.",
+    "author": "Unknown"
+  },
+  {
+    "id": "52",
+    "text": "You are shaped more by what you repeat than by what you believe.",
+    "author": "Unknown"
+  },
+  {
+    "id": "53",
+    "text": "Self-respect grows from promises kept to yourself.",
+    "author": "Unknown"
+  },
+  {
+    "id": "54",
+    "text": "The future punishes delay.",
+    "author": "Unknown"
+  },
+  {
+    "id": "55",
+    "text": "If you are waiting to feel ready, you will wait forever.",
+    "author": "Unknown"
+  },
+  {
+    "id": "56",
+    "text": "He who conquers himself is the mightiest warrior.",
+    "author": "Confucius"
+  },
+  {
+    "id": "57",
+    "text": "Waste no more time arguing what a good man should be. Be one.",
+    "author": "Marcus Aurelius"
+  },
+  {
+    "id": "58",
+    "text": "We are what we repeatedly do. Excellence, then, is not an act, but a habit.",
+    "author": "Aristotle (attributed)"
+  },
+  {
+    "id": "59",
+    "text": "In the middle of difficulty lies opportunity.",
+    "author": "Albert Einstein"
+  },
+  {
+    "id": "60",
+    "text": "If you are irritated by every rub, how will you be polished?",
+    "author": "Rumi"
+  },
+  {
+    "id": "61",
+    "text": "The unexamined life is not worth living.",
+    "author": "Socrates"
+  },
+  {
+    "id": "62",
+    "text": "A man who procrastinates in his choosing will inevitably have his choice made for him by circumstance.",
+    "author": "Hunter S. Thompson"
+  },
+  {
+    "id": "63",
+    "text": "You cannot escape the responsibility of tomorrow by evading it today.",
+    "author": "Abraham Lincoln"
+  },
+  {
+    "id": "64",
+    "text": "To live is to suffer, to survive is to find some meaning in the suffering.",
+    "author": "Friedrich Nietzsche"
+  },
+  {
+    "id": "65",
+    "text": "Be tolerant with others and strict with yourself.",
+    "author": "Marcus Aurelius"
+  },
+  {
+    "id": "66",
+    "text": "The price of greatness is responsibility.",
+    "author": "Winston Churchill"
+  },
+  {
+    "id": "67",
+    "text": "Do not pray for an easy life. Pray for the strength to endure a difficult one.",
+    "author": "Bruce Lee"
+  },
+  {
+    "id": "68",
+    "text": "It is not that we have a short time to live, but that we waste much of it.",
+    "author": "Seneca"
+  },
+  {
+    "id": "69",
+    "text": "Knowing yourself is the beginning of all wisdom.",
+    "author": "Aristotle"
+  },
+  {
+    "id": "70",
+    "text": "If you tell the truth, you don’t have to remember anything.",
+    "author": "Mark Twain"
+  },
+  {
+    "id": "71",
+    "text": "Between stimulus and response there is a space. In that space is our power to choose our response.",
+    "author": "Viktor Frankl"
+  },
+  {
+    "id": "72",
+    "text": "The man who moves fast alone may go quickly, but the one who moves with purpose goes far.",
+    "author": "Carl Jung (paraphrased)"
+  },
+  {
+    "id": "73",
+    "text": "You always own the option of having no opinion.",
+    "author": "Marcus Aurelius"
+  },
+  {
+    "id": "74",
+    "text": "I am not a product of my circumstances. I am a product of my decisions.",
+    "author": "Stephen R. Covey"
+  },
+  {
+    "id": "75",
+    "text": "It is not the mountain we conquer, but ourselves.",
+    "author": "Edmund Hillary"
+  },
+  {
+    "id": "76",
+    "text": "Most people live as if they are going to live forever, and die as if they never lived.",
+    "author": "James Dean"
+  },
+  {
+    "id": "77",
+    "text": "To improve is to change; to be perfect is to change often.",
+    "author": "Winston Churchill"
+  },
+  {
+    "id": "78",
+    "text": "The only way to deal with an unfree world is to become so absolutely free that your very existence is an act of rebellion.",
+    "author": "Albert Camus"
+  },
+  {
+    "id": "79",
+    "text": "A person who thinks all the time has nothing to think about except thoughts.",
+    "author": "Alan Watts"
+  },
+  {
+    "id": "80",
+    "text": "The future depends on what you do today.",
+    "author": "Mahatma Gandhi"
+  },
+  {
+    "id": "81",
+    "text": "If you want to make progress, you must leave the shore.",
+    "author": "Andre Gide"
+  },
+  {
+    "id": "82",
+    "text": "One day, in retrospect, the years of struggle will strike you as the most beautiful.",
+    "author": "Sigmund Freud"
+  },
+  {
+    "id": "83",
+    "text": "The mass of men lead lives of quiet desperation.",
+    "author": "Henry David Thoreau"
+  },
+  {
+    "id": "84",
+    "text": "You cannot step into the same river twice.",
+    "author": "Heraclitus"
+  },
+  {
+    "id": "85",
+    "text": "Do not go where the path may lead, go instead where there is no path and leave a trail.",
+    "author": "Ralph Waldo Emerson"
+  },
+  {
+    "id": "86",
+    "text": "If you want to know what God thinks of money, just look at the people he gives it to.",
+    "author": "Dorothy Parker"
+  },
+  {
+    "id": "87",
+    "text": "Life can only be understood backwards; but it must be lived forwards.",
+    "author": "Søren Kierkegaard"
+  },
+  {
+    "id": "88",
+    "text": "The greatest test of courage on earth is to bear defeat without losing heart.",
+    "author": "Robert Green Ingersoll"
+  },
+  {
+    "id": "89",
+    "text": "No man ever steps in the same river twice, for it’s not the same river and he’s not the same man.",
+    "author": "Heraclitus"
+  },
+  {
+    "id": "90",
+    "text": "The ability to observe without evaluating is the highest form of intelligence.",
+    "author": "Jiddu Krishnamurti"
+  },
+  {
+    "id": "91",
+    "text": "You can’t connect the dots looking forward; you can only connect them looking backwards.",
+    "author": "Steve Jobs"
+  },
+  {
+    "id": "92",
+    "text": "Nothing in life is as important as you think it is while you are thinking about it.",
+    "author": "Daniel Kahneman"
+  },
+  {
+    "id": "93",
+    "text": "Man is condemned to be free.",
+    "author": "Jean-Paul Sartre"
+  },
+  {
+    "id": "94",
+    "text": "The trouble is, you think you have time.",
+    "author": "Jack Kornfield"
+  },
+  {
+    "id": "95",
+    "text": "We shape our tools and thereafter our tools shape us.",
+    "author": "Marshall McLuhan"
+  },
+  {
+    "id": "96",
+    "text": "He who has a why to live can bear almost any how.",
+    "author": "Friedrich Nietzsche"
+  },
+  {
+    "id": "97",
+    "text": "It is no measure of health to be well adjusted to a profoundly sick society.",
+    "author": "Jiddu Krishnamurti"
+  },
+  {
+    "id": "98",
+    "text": "The individual has always had to struggle to keep from being overwhelmed by the tribe.",
+    "author": "Friedrich Nietzsche"
+  },
+  {
+    "id": "99",
+    "text": "A man is what he does, not what he says.",
+    "author": "Carl Jung (attributed)"
+  },
+  {
+    "id": "100",
+    "text": "You become what you give your attention to.",
+    "author": "William James (attributed)"
+  }
+]

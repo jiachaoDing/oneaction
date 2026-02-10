@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Infinity">
+  <path
+    d="M16 32
+       C16 22, 28 22, 32 32
+       C36 42, 48 42, 48 32
+       C48 22, 36 22, 32 32
+       C28 42, 16 42, 16 32"
+    fill="none"
+    stroke="#2A2A2A"
+    stroke-width="3"
+    stroke-linecap="round"
+    stroke-linejoin="round"/>
+</svg>

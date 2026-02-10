@@ -1,102 +1,47 @@
-[
-  {
-    "id": "1",
-    "text": "Clear the surface in front of you.",
-    "icon": "LayoutTemplate"
-  },
-  {
-    "id": "2",
-    "text": "Drink a glass of water.",
-    "icon": "GlassWater"
-  },
-  {
-    "id": "3",
-    "text": "Do 10 pushups.",
-    "icon": "Activity"
-  },
-  {
-    "id": "4",
-    "text": "Write down 3 things you are grateful for.",
-    "icon": "PenLine"
-  },
-  {
-    "id": "5",
-    "text": "Read 2 pages of a book.",
-    "icon": "BookOpen"
-  },
-  {
-    "id": "6",
-    "text": "Meditate for 5 minutes.",
-    "icon": "Circle"
-  },
-  {
-    "id": "7",
-    "text": "Send a kind message to a friend.",
-    "icon": "Send"
-  },
-  {
-    "id": "8",
-    "text": "Stretch your neck and shoulders.",
-    "icon": "Move"
-  },
-  {
-    "id": "9",
-    "text": "Organize your computer desktop.",
-    "icon": "Monitor"
-  },
-  {
-    "id": "10",
-    "text": "Delete 5 old emails.",
-    "icon": "MailX"
-  },
-  {
-    "id": "11",
-    "text": "Water a plant.",
-    "icon": "Sprout"
-  },
-  {
-    "id": "12",
-    "text": "Make your bed.",
-    "icon": "Layers"
-  },
-  {
-    "id": "13",
-    "text": "Take out the trash.",
-    "icon": "Trash2"
-  },
-  {
-    "id": "14",
-    "text": "Wash a dish.",
-    "icon": "Disc"
-  },
-  {
-    "id": "15",
-    "text": "Put away 5 items that are out of place.",
-    "icon": "Package"
-  },
-  {
-    "id": "16",
-    "text": "Check your calendar for tomorrow.",
-    "icon": "Calendar"
-  },
-  {
-    "id": "17",
-    "text": "Unsubscribe from one newsletter.",
-    "icon": "MailMinus"
-  },
-  {
-    "id": "18",
-    "text": "Clean your phone screen.",
-    "icon": "Smartphone"
-  },
-  {
-    "id": "19",
-    "text": "Listen to one song fully focused.",
-    "icon": "Music"
-  },
-  {
-    "id": "20",
-    "text": "Take 10 deep breaths.",
-    "icon": "Wind"
-  }
-]
+{
+  "Environment Order": [
+    { "id": "1", "text": "Clear the surface in front of you.", "icon": "LayoutTemplate" },
+    { "id": "12", "text": "Make your bed.", "icon": "Layers" },
+    { "id": "13", "text": "Take out the trash.", "icon": "Trash2" },
+    { "id": "15", "text": "Put away 5 items that are out of place.", "icon": "Package" },
+    { "id": "21", "text": "Wipe the desk surface with a cloth.", "icon": "LayoutTemplate" },
+    { "id": "31", "text": "Align your chair neatly under the desk.", "icon": "LayoutTemplate" },
+    { "id": "45", "text": "Wipe the kitchen counter.", "icon": "LayoutTemplate" },
+    { "id": "47", "text": "Fold one piece of clothing.", "icon": "Layers" },
+    { "id": "69", "text": "Organize cables on your desk.", "icon": "Layers" },
+    { "id": "74", "text": "Throw away expired food.", "icon": "Trash2" },
+    { "id": "90", "text": "Empty one small trash bin.", "icon": "Trash2" },
+    { "id": "98", "text": "Wipe one door handle.", "icon": "LayoutTemplate" },
+    { "id": "100", "text": "Close drawers or cabinets left open.", "icon": "LayoutTemplate" }
+  ],
+  "Body Order": [
+    { "id": "2", "text": "Drink a glass of water.", "icon": "GlassWater" },
+    { "id": "3", "text": "Do 10 pushups.", "icon": "Activity" },
+    { "id": "8", "text": "Stretch your neck and shoulders.", "icon": "Move" },
+    { "id": "61", "text": "Do 5 squats.", "icon": "Activity" },
+    { "id": "63", "text": "Hold a plank for 20 seconds.", "icon": "Activity" },
+    { "id": "132", "text": "Wash your hands thoroughly.", "icon": "Disc" }
+  ],
+  "Digital Order": [
+    { "id": "9", "text": "Organize your computer desktop.", "icon": "Monitor" },
+    { "id": "10", "text": "Delete 5 old emails.", "icon": "MailX" },
+    { "id": "17", "text": "Unsubscribe from one newsletter.", "icon": "MailMinus" },
+    { "id": "25", "text": "Close all unused browser tabs.", "icon": "Monitor" },
+    { "id": "40", "text": "Delete one useless file.", "icon": "Trash2" },
+    { "id": "70", "text": "Delete one unused app.", "icon": "Smartphone" },
+    { "id": "161", "text": "Close all browser tabs except the current one.", "icon": "Monitor" }
+  ],
+  "Social Responsibility": [
+    { "id": "50", "text": "Send one necessary message you have delayed.", "icon": "Send" },
+    { "id": "201", "text": "Reply to one message you have been avoiding.", "icon": "Send" },
+    { "id": "210", "text": "Confirm one agreement in writing.", "icon": "Send" },
+    { "id": "221", "text": "Send one respectful decline.", "icon": "Send" }
+  ],
+  "Facing Reality": [
+    { "id": "60", "text": "Write down one task you are avoiding.", "icon": "PenLine" },
+    { "id": "242", "text": "Define the next physical step of that task.", "icon": "PenLine" },
+    { "id": "246", "text": "Work on one task for exactly 5 minutes.", "icon": "Activity" },
+    { "id": "259", "text": "Pay one pending bill.", "icon": "Calendar" },
+    { "id": "260", "text": "Cancel something you will not attend.", "icon": "Calendar" }
+  ]
+}

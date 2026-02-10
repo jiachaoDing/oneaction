@@ -1,9 +1,10 @@
 import { AnimatePresence, motion } from 'framer-motion';
 import { WheelLayout } from './wheel/WheelLayout';
 import { AssignedScreen } from './AssignedScreen';
+import { QuoteWidget } from './QuoteWidget';
 import actions from '../content/actions.json';
 import type { Phase } from '../core/phase';
-import type { Action } from '../core/action';
+import { flattenActions, type Action, type ActionsByCategory } from '../core/action';
 
 interface EntryScreenProps {
   onStart: () => void;
@@ -17,10 +18,16 @@ export function EntryScreen({ onStart, onReset, phase, onWheelComplete, targetAc
   
   // Show text only in entry phase
   const isEntry = phase === 'entry';
+  const actionList = flattenActions(actions as ActionsByCategory);
 
   return (
     <div className="relative h-screen overflow-hidden flex flex-col items-center justify-center text-center bg-[#FDFBF7] text-[#111111]">
       
+      {/* Logo */}
+      <div className="absolute top-6 left-6 z-[60]">
+        <img src="/logo.svg" alt="One Action" className="w-10 h-10 opacity-90" />
+      </div>
+
       {/* Text Content */}
       <motion.div 
         key="entry-text"
@@ -40,8 +47,9 @@ export function EntryScreen({ onStart, onReset, phase, onWheelComplete, targetAc
           animate={{ gap: isEntry ? 8 : 0 }}
           transition={{ duration: 0.8, ease: "easeInOut" }}
         >
-            <p className="text-2xl md:text-3xl font-serif tracking-wide text-[#333]">Self-discipline is not a trait.</p>
-            <p className="text-2xl md:text-3xl font-serif tracking-wide text-[#333]">It’s an action you repeat.</p>
+            <p className="w-[95vw] max-w-3xl px-1 text-2xl sm:text-3xl md:text-4xl font-serif text-[#333] leading-tight tracking-tight md:tracking-wide">
+              If you do only one thing here, <span className="inline-block sm:inline">the world should be slightly better afterward.</span>
+            </p>
         </motion.div>
         
         <motion.div 
@@ -72,7 +80,7 @@ export function EntryScreen({ onStart, onReset, phase, onWheelComplete, targetAc
       {/* Wheel Layout - Unmounts when assigned to trigger layout transition */}
       {onWheelComplete && (
         <WheelLayout 
-          actions={actions}
+          actions={actionList}
           onComplete={onWheelComplete}
           targetAction={targetAction}
           phase={phase}
@@ -83,6 +91,9 @@ export function EntryScreen({ onStart, onReset, phase, onWheelComplete, targetAc
       {phase === 'assigned' && targetAction && (
         <AssignedScreen action={targetAction} onReset={onReset} />
       )}
+
+      {/* Quote Widget */}
+      <QuoteWidget />
     </div>
   );
 }

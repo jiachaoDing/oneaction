@@ -1,7 +1,7 @@
 # One Action
 
-> **Self-discipline is not a trait.**
-> **It’s an action you repeat.**
+> **If you do only one thing here,**
+> **the world should be slightly better afterward.**
 > **Start with one.**
 
 ---
@@ -126,7 +126,7 @@ If a user remains inside the product, it has failed its purpose.
    Displays the three‑line premise:
 
    > Self‑discipline is not a trait.
-   > It’s an action you repeat.
+   > the world should be slightly better afterward.
    > Start with one.
 
 2. **Commitment Gesture**
