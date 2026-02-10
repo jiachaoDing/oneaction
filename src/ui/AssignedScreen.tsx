@@ -1,28 +1,95 @@
-import { useTimer, formatTime } from '../core/timer';
+import { motion } from 'framer-motion';
+import { useEffect, useState } from 'react';
+import { ActionReveal } from './ActionReveal';
+import { CARD_WIDTH, CARD_HEIGHT, CARD_BORDER_RADIUS, CARD_TEXT_STYLE } from './constants';
 
 interface AssignedScreenProps {
   action: string;
+  onReset?: () => void;
 }
 
-export function AssignedScreen({ action }: AssignedScreenProps) {
-  const secondsLeft = useTimer(600); // 10 minutes
-  const isExpired = secondsLeft === 0;
+export function AssignedScreen({ action, onReset }: AssignedScreenProps) {
+  const [expanded, setExpanded] = useState(false);
+  const [showContent, setShowContent] = useState(false);
+  const [showFrontText, setShowFrontText] = useState(true);
+
+  useEffect(() => {
+    // Sequence:
+    // 1. Flip starts immediately (duration 0.8s)
+    // 2. Hide front text halfway through flip (0.4s) to prevent bleed-through
+    const t0 = setTimeout(() => setShowFrontText(false), 400);
+    // 3. Expand starts at 0.6s
+    const t1 = setTimeout(() => setExpanded(true), 800); 
+    // 4. Content reveal
+    const t2 = setTimeout(() => setShowContent(true), 1400); 
+    
+    return () => { clearTimeout(t0); clearTimeout(t1); clearTimeout(t2); };
+  }, []);
 
   return (
-    <div className="flex flex-col items-center justify-center h-screen text-center gap-4">
-      <h2>One action:</h2>
-      <p className="text-2xl font-bold my-8">{action}</p>
-      
-      <div className="mt-auto mb-8">
-        {!isExpired ? (
-          <p className="text-sm opacity-80 tabular-nums">
-            {formatTime(secondsLeft)}
-          </p>
-        ) : (
-          <p className="text-sm opacity-80">
-            Ten minutes have passed.
-          </p>
-        )}
+    <div className="fixed inset-0 z-50 flex items-center justify-center pointer-events-none">
+      <div className="relative w-full h-full" style={{ perspective: 1000 }}>
+        <motion.div
+          initial={{ 
+            width: CARD_WIDTH, 
+            height: CARD_HEIGHT, 
+            rotateY: 0,
+            borderRadius: CARD_BORDER_RADIUS,
+            opacity: 0,
+            scale: 0.8,
+            left: '50%',
+            top: '50%',
+            x: '-50%',
+            y: '-50%',
+          }}
+          animate={{
+            width: expanded ? '100vw' : CARD_WIDTH,
+            height: expanded ? '100vh' : CARD_HEIGHT,
+            rotateY: 180, 
+            borderRadius: expanded ? 0 : CARD_BORDER_RADIUS,
+            opacity: 1,
+            scale: 1,
+          }}
+          transition={{
+            default: { duration: 0.8, ease: "easeOut" },
+            rotateY: { duration: 0.8, ease: "easeInOut" },
+            width: { duration: 0.8, ease: [0.16, 1, 0.3, 1], delay: 0.6 },
+            height: { duration: 0.8, ease: [0.16, 1, 0.3, 1], delay: 0.6 },
+            borderRadius: { duration: 0.8, delay: 0.6 },
+          }}
+          style={{
+            transformStyle: "preserve-3d",
+            position: 'absolute',
+          }}
+          className="shadow-2xl pointer-events-auto"
+        >
+          {/* Front Face (Original Card Content) */}
+          <div 
+            className="absolute inset-0 flex flex-col items-center justify-start pt-16 p-6 bg-white text-[#111111] border border-[#E5E5E5] rounded-xl"
+            style={{ 
+              backfaceVisibility: 'hidden', 
+              WebkitBackfaceVisibility: 'hidden',
+            }}
+          >
+            {showFrontText && (
+              <div className={CARD_TEXT_STYLE}>
+                {action}
+              </div>
+            )}
+          </div>
+
+          {/* Back Face (Blank then Content) */}
+          <div 
+            className="absolute inset-0 bg-white text-[#111111] flex flex-col items-center justify-center"
+            style={{ 
+              transform: "rotateY(180deg)", 
+              backfaceVisibility: 'hidden', 
+              WebkitBackfaceVisibility: 'hidden'
+            }}
+          >
+            <ActionReveal action={action} visible={showContent} onReset={onReset} />
+          </div>
+        </motion.div>
       </div>
     </div>
   );
