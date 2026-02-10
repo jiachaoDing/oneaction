@@ -1,10 +1,12 @@
 import { motion } from 'framer-motion';
 import { useEffect, useState } from 'react';
 import { ActionReveal } from './ActionReveal';
+import { ActionIcon } from './ActionIcon';
 import { CARD_WIDTH, CARD_HEIGHT, CARD_BORDER_RADIUS, CARD_TEXT_STYLE } from './constants';
+import type { Action } from '../core/action';
 
 interface AssignedScreenProps {
-  action: string;
+  action: Action;
   onReset?: () => void;
 }
 
@@ -35,8 +37,8 @@ export function AssignedScreen({ action, onReset }: AssignedScreenProps) {
             height: CARD_HEIGHT, 
             rotateY: 0,
             borderRadius: CARD_BORDER_RADIUS,
-            opacity: 0,
-            scale: 0.8,
+            opacity: 1,
+            scale: 1,
             left: '50%',
             top: '50%',
             x: '-50%',
@@ -73,20 +75,32 @@ export function AssignedScreen({ action, onReset }: AssignedScreenProps) {
           >
             {showFrontText && (
               <div className={CARD_TEXT_STYLE}>
-                {action}
+                {action.text}
               </div>
             )}
           </div>
 
-          {/* Back Face (Blank then Content) */}
+          {/* Back Face (Icon then Content) */}
           <div 
             className="absolute inset-0 bg-white text-[#111111] flex flex-col items-center justify-center"
             style={{ 
               transform: "rotateY(180deg)", 
               backfaceVisibility: 'hidden', 
-              WebkitBackfaceVisibility: 'hidden'
+              WebkitBackfaceVisibility: 'hidden',
+              borderRadius: 'inherit',
             }}
           >
+            {/* Centered Icon - Fades out when content appears */}
+            <div className="absolute inset-0 flex items-center justify-center pointer-events-none">
+               <motion.div 
+                  className="w-32 h-32 text-[#111111]/80"
+                  animate={{ opacity: showContent ? 0 : 1 }}
+                  transition={{ duration: 0.5 }}
+               >
+                  <ActionIcon name={action.icon} className="w-full h-full" strokeWidth={1} />
+               </motion.div>
+            </div>
+
             <ActionReveal action={action} visible={showContent} onReset={onReset} />
           </div>
         </motion.div>

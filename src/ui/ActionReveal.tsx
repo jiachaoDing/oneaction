@@ -1,8 +1,9 @@
 import { motion, AnimatePresence } from 'framer-motion';
 import { useState, useEffect } from 'react';
+import type { Action } from '../core/action';
 
 interface ActionRevealProps {
-  action: string;
+  action: Action;
   visible: boolean;
   onReset?: () => void;
 }
@@ -48,7 +49,7 @@ export function ActionReveal({ action, visible, onReset }: ActionRevealProps) {
     >
       <div className="flex flex-col items-center gap-6">
         <h2 className="text-4xl md:text-6xl font-serif font-bold leading-tight text-[#111111]">
-          {action}
+          {action.text}
         </h2>
         <div className="w-12 h-[2px] bg-[#111111]/20" />
       </div>
@@ -59,8 +60,11 @@ export function ActionReveal({ action, visible, onReset }: ActionRevealProps) {
           {formatTime(timeLeft)}
         </div>
         
-        <p className="text-lg font-serif italic text-[#111111]/40">
-           {isFinished ? "Time is up." : "Start now."}
+        <p 
+          className={`text-lg font-serif italic text-[#111111]/40 transition-colors duration-300 ${!isFinished ? "cursor-pointer hover:text-[#111111]" : ""}`}
+          onClick={() => !isFinished && onReset?.()}
+        >
+           {isFinished ? "Time is up." : "End now"}
         </p>
       </div>
 

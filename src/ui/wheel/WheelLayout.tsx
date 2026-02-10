@@ -2,11 +2,12 @@ import { useEffect, useState, useRef, useMemo } from 'react';
 import { motion, useMotionValue, animate, type AnimationPlaybackControls } from 'framer-motion';
 import { WheelCard } from './WheelCard';
 import type { Phase } from '../../core/phase';
+import type { Action } from '../../core/action';
 
 interface WheelLayoutProps {
-  actions: string[];
-  onComplete: (selectedAction: string) => void;
-  targetAction?: string | null;
+  actions: Action[];
+  onComplete: (selectedAction: Action) => void;
+  targetAction?: Action | null;
   phase?: Phase;
 }
 
@@ -76,7 +77,7 @@ export function WheelLayout({ actions, onComplete, targetAction, phase }: WheelL
     let targetIndex = -1;
     const matchingIndices: number[] = [];
     wheelItems.forEach((item, index) => {
-      if (item === targetAction) matchingIndices.push(index);
+      if (targetAction && item.id === targetAction.id) matchingIndices.push(index);
     });
 
     if (matchingIndices.length > 0) {

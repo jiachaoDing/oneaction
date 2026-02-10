@@ -1,22 +1,102 @@
 [
-  "Clear the surface in front of you.",
-  "Drink a glass of water.",
-  "Do 10 pushups.",
-  "Write down 3 things you are grateful for.",
-  "Read 2 pages of a book.",
-  "Meditate for 5 minutes.",
-  "Send a kind message to a friend.",
-  "Stretch your neck and shoulders.",
-  "Organize your computer desktop.",
-  "Delete 5 old emails.",
-  "Water a plant.",
-  "Make your bed.",
-  "Take out the trash.",
-  "Wash a dish.",
-  "Put away 5 items that are out of place.",
-  "Check your calendar for tomorrow.",
-  "Unsubscribe from one newsletter.",
-  "Clean your phone screen.",
-  "Listen to one song fully focused.",
-  "Take 10 deep breaths."
+  {
+    "id": "1",
+    "text": "Clear the surface in front of you.",
+    "icon": "LayoutTemplate"
+  },
+  {
+    "id": "2",
+    "text": "Drink a glass of water.",
+    "icon": "GlassWater"
+  },
+  {
+    "id": "3",
+    "text": "Do 10 pushups.",
+    "icon": "Activity"
+  },
+  {
+    "id": "4",
+    "text": "Write down 3 things you are grateful for.",
+    "icon": "PenLine"
+  },
+  {
+    "id": "5",
+    "text": "Read 2 pages of a book.",
+    "icon": "BookOpen"
+  },
+  {
+    "id": "6",
+    "text": "Meditate for 5 minutes.",
+    "icon": "Circle"
+  },
+  {
+    "id": "7",
+    "text": "Send a kind message to a friend.",
+    "icon": "Send"
+  },
+  {
+    "id": "8",
+    "text": "Stretch your neck and shoulders.",
+    "icon": "Move"
+  },
+  {
+    "id": "9",
+    "text": "Organize your computer desktop.",
+    "icon": "Monitor"
+  },
+  {
+    "id": "10",
+    "text": "Delete 5 old emails.",
+    "icon": "MailX"
+  },
+  {
+    "id": "11",
+    "text": "Water a plant.",
+    "icon": "Sprout"
+  },
+  {
+    "id": "12",
+    "text": "Make your bed.",
+    "icon": "Layers"
+  },
+  {
+    "id": "13",
+    "text": "Take out the trash.",
+    "icon": "Trash2"
+  },
+  {
+    "id": "14",
+    "text": "Wash a dish.",
+    "icon": "Disc"
+  },
+  {
+    "id": "15",
+    "text": "Put away 5 items that are out of place.",
+    "icon": "Package"
+  },
+  {
+    "id": "16",
+    "text": "Check your calendar for tomorrow.",
+    "icon": "Calendar"
+  },
+  {
+    "id": "17",
+    "text": "Unsubscribe from one newsletter.",
+    "icon": "MailMinus"
+  },
+  {
+    "id": "18",
+    "text": "Clean your phone screen.",
+    "icon": "Smartphone"
+  },
+  {
+    "id": "19",
+    "text": "Listen to one song fully focused.",
+    "icon": "Music"
+  },
+  {
+    "id": "20",
+    "text": "Take 10 deep breaths.",
+    "icon": "Wind"
+  }
 ]

@@ -1,10 +1,11 @@
 import { useState, useEffect } from 'react';
 import type { Phase } from './core/phase';
+import type { Action } from './core/action';
 import { EntryScreen } from './ui/EntryScreen';
 
 function App() {
   const [phase, setPhase] = useState<Phase>('entry');
-  const [action, setAction] = useState<string>('');
+  const [action, setAction] = useState<Action | null>(null);
 
   useEffect(() => {
     // Clear any existing session storage to ensure fresh start
@@ -12,14 +13,14 @@ function App() {
     sessionStorage.removeItem('locked_timestamp');
   }, []);
 
-  const handleFlipComplete = (selectedAction: string) => {
+  const handleFlipComplete = (selectedAction: Action) => {
     // No storage persistence requested
     setAction(selectedAction);
     setPhase('assigned');
   };
 
   const handleReset = () => {
-    setAction('');
+    setAction(null);
     setPhase('entry');
   };
 
@@ -29,7 +30,7 @@ function App() {
       onStart={() => setPhase('flip')}
       onReset={handleReset}
       onWheelComplete={handleFlipComplete}
-      targetAction={action || null}
+      targetAction={action}
     />
   );
 }

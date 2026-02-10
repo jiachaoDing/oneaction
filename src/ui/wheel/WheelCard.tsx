@@ -1,10 +1,11 @@
 import { motion, useTransform, MotionValue, useSpring, animate } from 'framer-motion';
 import { useEffect } from 'react';
 import type { Phase } from '../../core/phase';
+import type { Action } from '../../core/action';
 import { CARD_WIDTH, CARD_HEIGHT, CARD_TEXT_STYLE } from '../constants';
 
 interface WheelCardProps {
-  content: string;
+  content: Action;
   baseAngle: number;
   rotation: MotionValue<number>;
   radius: number;
@@ -67,7 +68,7 @@ export function WheelCard({ content, baseAngle, rotation, radius, isWinner, phas
     >
       {!isWinningCard && (
         <div className={CARD_TEXT_STYLE}>
-          {content}
+          {content.text}
         </div>
       )}
     </motion.div>

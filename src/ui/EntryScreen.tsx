@@ -3,13 +3,14 @@ import { WheelLayout } from './wheel/WheelLayout';
 import { AssignedScreen } from './AssignedScreen';
 import actions from '../content/actions.json';
 import type { Phase } from '../core/phase';
+import type { Action } from '../core/action';
 
 interface EntryScreenProps {
   onStart: () => void;
   onReset?: () => void;
   phase: Phase; 
-  onWheelComplete?: (action: string) => void;
-  targetAction?: string | null;
+  onWheelComplete?: (action: Action) => void;
+  targetAction?: Action | null;
 }
 
 export function EntryScreen({ onStart, onReset, phase, onWheelComplete, targetAction }: EntryScreenProps) {
@@ -21,28 +22,36 @@ export function EntryScreen({ onStart, onReset, phase, onWheelComplete, targetAc
     <div className="relative h-screen overflow-hidden flex flex-col items-center justify-center text-center bg-[#FDFBF7] text-[#111111]">
       
       {/* Text Content */}
-      <AnimatePresence>
-        {isEntry && (
-          <motion.div 
-            key="entry-text"
-            layout
-            initial={{ opacity: 0, y: 10 }}
-            animate={{ scale: 1, opacity: 1, y: 0 }}
-            exit={{ opacity: 0, scale: 0.9, filter: "blur(10px)" }}
-            transition={{ duration: 0.8, ease: "easeInOut" }}
-            className="z-10 flex flex-col items-center gap-6 absolute top-[40%] left-1/2 -translate-x-1/2 -translate-y-1/2"
-          >
-            <div className="flex flex-col gap-2">
-                <p className="text-2xl md:text-3xl font-serif tracking-wide text-[#333]">Self-discipline is not a trait.</p>
-                <p className="text-2xl md:text-3xl font-serif tracking-wide text-[#333]">It’s an action you repeat.</p>
-            </div>
-            
-            <div className="w-12 h-[1px] bg-[#333]/20 my-2" />
-            
-            <p className="text-xl md:text-2xl font-serif italic text-[#111111]">Start with one.</p>
-          </motion.div>
-        )}
-      </AnimatePresence>
+      <motion.div 
+        key="entry-text"
+        layout
+        initial={{ opacity: 0, y: 10 }}
+        animate={{ 
+          scale: 1, 
+          opacity: 1, 
+          y: isEntry ? 0 : -250,
+          gap: isEntry ? 24 : 6
+        }}
+        transition={{ duration: 0.8, ease: "easeInOut" }}
+        className="z-10 flex flex-col items-center absolute top-[40%] left-1/2 -translate-x-1/2 -translate-y-1/2"
+      >
+        <motion.div 
+          className="flex flex-col items-center"
+          animate={{ gap: isEntry ? 8 : 0 }}
+          transition={{ duration: 0.8, ease: "easeInOut" }}
+        >
+            <p className="text-2xl md:text-3xl font-serif tracking-wide text-[#333]">Self-discipline is not a trait.</p>
+            <p className="text-2xl md:text-3xl font-serif tracking-wide text-[#333]">It’s an action you repeat.</p>
+        </motion.div>
+        
+        <motion.div 
+          className="w-12 h-[1px] bg-[#333]/20"
+          animate={{ marginBlock: isEntry ? 8 : 2 }}
+          transition={{ duration: 0.8, ease: "easeInOut" }}
+        />
+        
+        <p className="text-xl md:text-2xl font-serif italic text-[#111111]">Start with one.</p>
+      </motion.div>
 
       {/* Start Button */}
       <AnimatePresence>
